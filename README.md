@@ -13,7 +13,7 @@
 [gfi-badge]:https://img.shields.io/github/issues-search/dapr/rust-sdk?query=type%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22&label=Good%20first%20issues&style=flat&logo=github
 [gfi-url]:https://github.com/dapr/rust-sdk/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22
 [discord-badge]: https://img.shields.io/discord/778680217417809931?label=Discord&style=flat&logo=discord
-[discord-url]: https://aka.ms/dapr-discord
+[discord-url]: http://bit.ly/dapr-discord
 [youtube-badge]:https://img.shields.io/youtube/channel/views/UCtpSQ9BLB_3EXdWAUQYwnRA?style=flat&label=YouTube%20views&logo=youtube
 [youtube-link]:https://youtube.com/@daprdev
 [bluesky-badge]:https://img.shields.io/badge/Follow-%40daprdev.bsky.social-0056A1?logo=bluesky
